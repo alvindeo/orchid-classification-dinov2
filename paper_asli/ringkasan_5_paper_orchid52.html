@@ -1,0 +1,219 @@
+
+<h2 class="sr-only">Ringkasan 5 paper yang menggunakan dataset Orchids-52 beserta model, akurasi, dan tujuan penelitian</h2>
+<style>
+  * { box-sizing: border-box; }
+  .wrap { padding: 14px 0 28px; font-family: var(--font-sans); }
+  .tbl-wrap { overflow-x: auto; margin-bottom: 24px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; table-layout: fixed; }
+  colgroup col:nth-child(1) { width: 22%; }
+  colgroup col:nth-child(2) { width: 20%; }
+  colgroup col:nth-child(3) { width: 13%; }
+  colgroup col:nth-child(4) { width: 45%; }
+  thead tr { background: var(--color-background-secondary); }
+  thead th { padding: 10px 12px; text-align: left; font-size: 11px; font-weight: 500; color: var(--color-text-tertiary); text-transform: uppercase; letter-spacing: .06em; border-bottom: 0.5px solid var(--color-border-secondary); }
+  tbody tr { border-bottom: 0.5px solid var(--color-border-tertiary); }
+  tbody tr:last-child { border-bottom: none; }
+  tbody tr:hover td { background: var(--color-background-secondary); }
+  td { padding: 10px 12px; vertical-align: top; color: var(--color-text-primary); line-height: 1.55; }
+  .paper-id { font-size: 10px; font-weight: 500; color: var(--color-text-tertiary); margin-bottom: 3px; text-transform: uppercase; letter-spacing: .05em; }
+  .paper-name { font-size: 12px; font-weight: 500; color: var(--color-text-primary); line-height: 1.4; margin-bottom: 3px; }
+  .paper-author { font-size: 11px; color: var(--color-text-tertiary); }
+  .badge { font-size: 10px; padding: 2px 7px; border-radius: 8px; font-weight: 500; display: inline-block; margin: 1px 1px 1px 0; }
+  .b-blue { background: #E6F1FB; color: #0C447C; }
+  .b-teal { background: #E1F5EE; color: #085041; }
+  .b-amber { background: #FAEEDA; color: #633806; }
+  .b-purple { background: #EEEDFE; color: #3C3489; }
+  .b-green { background: #EAF3DE; color: #27500A; }
+  .b-coral { background: #FAECE7; color: #712B13; }
+  .b-gray { background: #F1EFE8; color: #444441; }
+  .acc { font-size: 14px; font-weight: 500; color: var(--color-text-success); display: block; margin-bottom: 2px; }
+  .acc-note { font-size: 11px; color: var(--color-text-tertiary); }
+  .acc-bad { font-size: 14px; font-weight: 500; color: var(--color-text-danger); display: block; margin-bottom: 2px; }
+  .tujuan { font-size: 12px; color: var(--color-text-primary); line-height: 1.55; }
+  .gap-section { margin-top: 4px; }
+  .gap-title { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: .07em; color: var(--color-text-tertiary); margin-bottom: 10px; }
+  .gap-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .gap-card { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 10px 12px; border-left: 3px solid #9FE1CB; border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0; }
+  .gap-card.yours { background: var(--color-background-info); border-left-color: #378ADD; }
+  .gap-head { font-size: 12px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 4px; }
+  .gap-body { font-size: 11px; color: var(--color-text-secondary); line-height: 1.5; }
+  .gap-card.yours .gap-head { color: var(--color-text-info); }
+  .gap-card.yours .gap-body { color: var(--color-text-info); }
+  .ask-btn { margin-top: 16px; font-size: 12px; padding: 7px 16px; border-radius: var(--border-radius-md); background: transparent; border: 0.5px solid var(--color-border-secondary); color: var(--color-text-secondary); cursor: pointer; display: block; }
+  .ask-btn:hover { background: var(--color-background-secondary); }
+  @media (prefers-color-scheme: dark) {
+    .b-blue { background: #042C53; color: #B5D4F4; }
+    .b-teal { background: #04342C; color: #9FE1CB; }
+    .b-amber { background: #412402; color: #FAC775; }
+    .b-purple { background: #26215C; color: #CECBF6; }
+    .b-green { background: #173404; color: #C0DD97; }
+    .b-coral { background: #4A1B0C; color: #F0997B; }
+    .b-gray { background: #2C2C2A; color: #D3D1C7; }
+  }
+</style>
+<div class="wrap">
+  <div class="tbl-wrap">
+    <table>
+      <colgroup>
+        <col/><col/><col/><col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Paper</th>
+          <th>Model / arsitektur</th>
+          <th>Akurasi tertinggi</th>
+          <th>Tujuan penelitian</th>
+        </tr>
+      </thead>
+      <tbody>
+
+        <tr>
+          <td>
+            <div class="paper-id">#1 · Springer · 2019</div>
+            <div class="paper-name">Orchids Classification Using Spatial Transformer Network with Adaptive Scaling</div>
+            <div class="paper-author">Sarachai et al.</div>
+            <div style="margin-top:5px">
+              <span class="badge b-gray">Pembuat dataset</span>
+              <span class="badge b-amber">Baseline utama</span>
+            </div>
+          </td>
+          <td>
+            <span class="badge b-blue">D-CNN</span>
+            <span class="badge b-blue">Spatial Transformer Network (STN)</span>
+            <span class="badge b-purple">Ensemble (GPN + LPN + ENN)</span>
+            <div style="margin-top:5px; font-size:11px; color:var(--color-text-secondary)">Arsitektur custom 3 modul: global + lokal + ensemble</div>
+          </td>
+          <td>
+            <span class="acc">93.32%</span>
+            <span class="acc-note">State of the art saat itu pada Orchids-52</span>
+          </td>
+          <td class="tujuan">
+            Mengklasifikasikan 52 spesies anggrek Thailand menggunakan pendekatan hybrid CNN yang memisahkan fitur global (keseluruhan bunga) dan lokal (organ tertentu seperti petal dan sepal). Menjadi paper pertama yang memperkenalkan dataset Orchids-52.
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <div class="paper-id">#2 · Springer · 2022</div>
+            <div class="paper-name">Orchid Classification Using Homogeneous Ensemble of Small Deep CNN</div>
+            <div class="paper-author">Sarachai et al.</div>
+            <div style="margin-top:5px">
+              <span class="badge b-teal">Lanjutan paper #1</span>
+            </div>
+          </td>
+          <td>
+            <span class="badge b-blue">Ensemble CNN kecil</span>
+            <span class="badge b-purple">Transfer Learning</span>
+            <span class="badge b-purple">GPN + LPN + ENN (disempurnakan)</span>
+          </td>
+          <td>
+            <span class="acc">Lebih tinggi dari #1</span>
+            <span class="acc-note">Melampaui 93.32% dengan ensemble</span>
+          </td>
+          <td class="tujuan">
+            Menyempurnakan arsitektur paper #1 dengan menggunakan ensemble dari banyak CNN kecil (small CNN) yang digabungkan secara homogen. Tujuannya: membuktikan bahwa model kecil yang diensemble bisa mengalahkan model tunggal yang besar.
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <div class="paper-id">#3 · PMC / PLoS ONE · 2021</div>
+            <div class="paper-name">Automated Color Detection in Orchids Using Color Labels and Deep Learning</div>
+            <div class="paper-author">Hinsberger et al.</div>
+            <div style="margin-top:5px">
+              <span class="badge b-coral">Fokus berbeda</span>
+            </div>
+          </td>
+          <td>
+            <span class="badge b-blue">VGG16</span>
+            <span class="badge b-blue">InceptionV3</span>
+            <span class="badge b-blue">ResNet50</span>
+            <span class="badge b-blue">Xception</span>
+            <span class="badge b-blue">NasNet</span>
+            <div style="margin-top:5px; font-size:11px; color:var(--color-text-secondary)">5 arsitektur diuji dengan berbagai skema layer unfreezing</div>
+          </td>
+          <td>
+            <span class="acc">Tergantung konfigurasi</span>
+            <span class="acc-note">Tidak murni klasifikasi spesies — fokus pada deteksi warna</span>
+          </td>
+          <td class="tujuan">
+            Mengembangkan model deteksi warna bunga anggrek secara otomatis menggunakan label warna tekstual (bukan label spesies). Menguji 5 arsitektur CNN dengan berbagai tingkat unfreezing layer transfer learning untuk menemukan konfigurasi optimal.
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <div class="paper-id">#4 · JAIC Indonesia · Des 2024</div>
+            <div class="paper-name">Orchid Species Classification Using DenseNet121 with Data Imbalance Handling</div>
+            <div class="paper-author">Jurnal Applied Informatics and Computing</div>
+            <div style="margin-top:5px">
+              <span class="badge b-green">Jurnal Indonesia</span>
+              <span class="badge b-teal">Terbaru 2024</span>
+            </div>
+          </td>
+          <td>
+            <span class="badge b-blue">DenseNet121</span>
+            <span class="badge b-purple">Transfer Learning</span>
+            <span class="badge b-amber">SMOTE / Class Weighting</span>
+          </td>
+          <td>
+            <span class="acc">Tinggi (4 spesies)</span>
+            <span class="acc-note">Dataset lebih kecil: Phalaenopsis, Cattleya, Vanda, Dendrobium</span>
+          </td>
+          <td class="tujuan">
+            Mengklasifikasikan 4 spesies anggrek populer menggunakan DenseNet121 dengan penekanan pada penanganan data tidak seimbang (imbalanced). Konteks lokal Indonesia — membuktikan model bisa bekerja meski distribusi kelas tidak merata.
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <div class="paper-id">#5 · Ilkom Jurnal · Des 2024</div>
+            <div class="paper-name">Comparison of CNN Models for Feasibility of Selling Orchids</div>
+            <div class="paper-author">Chusna & Khumaidi</div>
+            <div style="margin-top:5px">
+              <span class="badge b-green">Jurnal Indonesia</span>
+              <span class="badge b-coral">Angle berbeda: kelayakan jual</span>
+            </div>
+          </td>
+          <td>
+            <span class="badge b-blue">VGG-16</span>
+            <span class="badge b-blue">ResNet-50</span>
+            <div style="margin-top:5px; font-size:11px; color:var(--color-text-secondary)">Hanya 2 model dibandingkan</div>
+          </td>
+          <td>
+            <span class="acc">VGG-16: 98%</span>
+            <span class="acc-bad">ResNet-50: 69%</span>
+            <span class="acc-note">Gap sangat besar antar model — menarik untuk ditelusuri</span>
+          </td>
+          <td class="tujuan">
+            Mengklasifikasikan anggrek ke 3 kategori kelayakan jual: layak jual, potensial jual, dan tidak layak jual. Membandingkan VGG-16 vs ResNet-50 dengan transfer learning. Menemukan VGG-16 jauh unggul — tapi belum menguji model modern seperti EfficientNet.
+          </td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+
+  <div class="gap-section">
+    <div class="gap-title">Research gap yang terbuka untuk penelitianmu</div>
+    <div class="gap-grid">
+      <div class="gap-card">
+        <div class="gap-head">Model modern belum dicoba</div>
+        <div class="gap-body">EfficientNetV2 dan MobileNetV3 belum pernah diuji pada Orchids-52. Semua paper masih memakai VGG, ResNet, DenseNet generasi lama.</div>
+      </div>
+      <div class="gap-card">
+        <div class="gap-head">Komparasi 3+ model sekaligus</div>
+        <div class="gap-body">Paper #5 hanya membandingkan 2 model. Belum ada yang membandingkan 3 model modern secara komprehensif + Grad-CAM.</div>
+      </div>
+      <div class="gap-card">
+        <div class="gap-head">Mengapa ResNet-50 hanya 69%?</div>
+        <div class="gap-body">Paper #5 tidak menjelaskan mengapa ResNet-50 sangat buruk (69%). Ini pertanyaan terbuka yang bisa dijawab penelitianmu.</div>
+      </div>
+      <div class="gap-card yours">
+        <div class="gap-head">Peluang skripsimu</div>
+        <div class="gap-body">Bandingkan ResNet-50 vs EfficientNetV2 vs MobileNetV3 pada Orchids-52 — lengkap dengan Grad-CAM dan analisis mengapa performa tiap model berbeda.</div>
+      </div>
+    </div>
+    <button class="ask-btn" onclick="sendPrompt('Susunkan judul skripsi dan rumusan masalah berdasarkan research gap dari 5 paper orchid tersebut, dengan pendekatan komparatif ResNet-50 vs EfficientNetV2 vs MobileNetV3')">Susunkan judul & rumusan masalah berdasarkan gap ini ↗</button>
+  </div>
+</div>

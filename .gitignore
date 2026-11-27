@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Dataset
+dataset/
+dataset_oxford/
+
+# Training outputs
+output/
+notebooks/output/
+scratch/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Jupyter temporary
+.ipynb_checkpoints/
