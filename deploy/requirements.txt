@@ -1,20 +1,6 @@
-# Orchid52 Classification — Dependencies
-# =========================================================
-# Install: pip install -r requirements.txt
-# =========================================================
-
-# Web framework
 streamlit>=1.32.0
-
-# Deep Learning
 torch>=2.0.0
 torchvision>=0.15.0
-
-# Image processing
 Pillow>=9.0.0
-
-# Hugging Face Hub (download checkpoint)
 huggingface_hub>=0.20.0
-
-# Numerical computing
 numpy>=1.24.0
