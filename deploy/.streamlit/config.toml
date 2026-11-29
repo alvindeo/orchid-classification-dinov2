@@ -1,0 +1,27 @@
+# .streamlit/config.toml
+# Konfigurasi Streamlit untuk deployment di Streamlit Cloud
+# Dokumentasi: https://docs.streamlit.io/library/advanced-features/configuration
+
+[server]
+# Nonaktifkan file watcher (tidak diperlukan di cloud, hemat resource)
+fileWatcherType = "none"
+# Maks ukuran upload: 50 MB (cukup untuk foto anggrek)
+maxUploadSize = 50
+# Hindari kebocoran info environment di cloud
+enableStaticServing = false
+
+[browser]
+# Kumpulkan usage stats dinonaktifkan untuk privasi
+gatherUsageStats = false
+
+[theme]
+# Tema custom "Modern Orchid Flora"
+primaryColor         = "#7C3AED"
+backgroundColor      = "#F8FAFC"
+secondaryBackgroundColor = "#F3E8FF"
+textColor            = "#0F172A"
+font                 = "sans serif"
+
+[runner]
+# Magic commands dinonaktifkan (lebih aman di production)
+magicEnabled = false

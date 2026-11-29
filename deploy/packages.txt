@@ -1,0 +1,12 @@
+# packages.txt — Dependensi sistem (apt-get) untuk Streamlit Cloud
+# Diperlukan agar libGL (OpenCV/PIL) dan library sistem lainnya tersedia
+# di lingkungan Ubuntu Streamlit Cloud.
+#
+# Referensi: https://docs.streamlit.io/streamlit-community-cloud/deploy-your-app/app-dependencies
+
+# Library grafis untuk Pillow / torchvision image ops
+libglib2.0-0
+libsm6
+libxrender1
+libxext6
+libgl1-mesa-glx
